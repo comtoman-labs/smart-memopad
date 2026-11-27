@@ -5,6 +5,14 @@
 
 ---
 
+## 🖥️ 프로그램 실행 화면
+
+<p align="center">
+  <img src="doc/screenshot.png" alt="Smart MemoPad 실행 화면" width="100%">
+</p>
+
+---
+
 ## 🌟 주요 특징 및 기능
 
 ### 1. 🧮 16진수, 2진수 및 정밀 수식 계산 지원 (No eval)
@@ -108,6 +116,8 @@ python main.py
 
 ```text
 smart-memopad/
+├── doc/
+│   └── screenshot.png   # 프로그램 실행 화면 스크린샷
 ├── main.py              # 프로그램 엔트리포인트, UI 및 수식 계산기 파서
 ├── test_calculator.py   # 수식 파서 단위 테스트 스위트 (9개 테스트 케이스)
 ├── icon.ico             # 프로그램 창 및 단독 실행 파일 아이콘
